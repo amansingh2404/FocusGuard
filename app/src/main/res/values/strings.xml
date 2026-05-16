@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="accessibility_description">FocusGuard monitors foreground apps to enforce focus sessions and block distracting apps.</string>
+    <string name="channel_blocking_name">App Blocking</string>
+    <string name="channel_blocking_desc">Shown while FocusGuard is actively blocking apps</string>
+
+</resources>

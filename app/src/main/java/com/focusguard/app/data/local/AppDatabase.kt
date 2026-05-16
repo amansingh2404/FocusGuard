@@ -1,0 +1,17 @@
+package com.focusguard.app.data.local
+
+import androidx.room.Database
+import androidx.room.RoomDatabase
+import com.focusguard.app.data.local.dao.*
+import com.focusguard.app.data.local.entity.*
+
+@Database(
+    entities = [TaskEntity::class, SubtaskEntity::class, BlockRuleEntity::class, FocusSessionEntity::class],
+    version = 1, exportSchema = false
+)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun taskDao(): TaskDao
+    abstract fun subtaskDao(): SubtaskDao
+    abstract fun blockRuleDao(): BlockRuleDao
+    abstract fun focusSessionDao(): FocusSessionDao
+}
